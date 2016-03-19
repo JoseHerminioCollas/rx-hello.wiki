@@ -2,7 +2,7 @@ Welcome to the rx-hello wiki!
 
 todo:
 
-## multiserv branch
+###  branch multiserv
 * Get multiple services: weather, maps, city info
   appStream.onNext( type:'onload', data:{} )
   cloud.weather()
