@@ -1,5 +1,12 @@
 Welcome to the rx-hello wiki!
 
+A repository to establish a base application architectures that utilize ReactJS and Reactive Extensions.
+
+To the end of establishing this repository a demonstration application is created, goatstone.react-rx.Weather.
+Weather displays information about the weather for a list of given cities.
+[Image]
+
+
 todo:
 
 ###  branch multiserv
