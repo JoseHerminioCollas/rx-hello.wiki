@@ -1,8 +1,6 @@
-### Install
+## Install
 
 * Clone the repo: git clone `git clone https://github.com/JoseHerminioCollas/rx-hello.git`
-
-## Install
 
 * cd `rx-hello`
 
