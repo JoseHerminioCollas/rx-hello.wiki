@@ -1,4 +1,4 @@
-Welcome to the rx-hello wiki!
+## rx-hello 
 
 A repository to establish a base application architecture that utilizes ReactJS and Reactive Extensions.
 
