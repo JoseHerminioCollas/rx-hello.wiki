@@ -10,3 +10,11 @@ Weather displays information about the weather for a list of given cities.
 [Image]
 
 
+## Methodologies to Establish
+
+* User action streams
+* Retrieve remote data as streams
+* Create non-linear timing for streams
+* Use ES6 generator functions for streams
+* Utilize and incorporate the `async` library with Rx as needed
+
