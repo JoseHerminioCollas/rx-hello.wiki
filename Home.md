@@ -4,7 +4,7 @@ A repository to establish a base application architecture that utilizes ReactJS 
 
 To the end of establishing this repository a demonstration application is created, 
 
- > goatstone.react-rx.Weather.
+ > http://weather-goatstone.appspot.com/
 
 Weather displays information about the weather for a list of given cities.
 [Image]
