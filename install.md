@@ -4,9 +4,13 @@
 
 `git clone https://github.com/JoseHerminioCollas/rx-hello.git`
 
-* cd `rx-hello`
+* cd into the folder created 
 
-* `npm install`
+`cd rx-hello`
+
+* Install the dependencies 
+
+`npm install`
 
 * Create a sym link to used to in order to enable absolute paths in `require()` expressions.
 
